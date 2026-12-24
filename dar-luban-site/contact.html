@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Dar Luban to ask about our Omani frankincense collection or place an order.">
+  <meta name="theme-color" content="#FBF7F0">
+  <title>Contact Us — Dar Luban</title>
+  <link rel="icon" href="./assets/emblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=20261224-3">
+  <script type="module" src="./app.js?v=20261224-3"></script>
+</head>
+<body data-page="contact">
+  <header class="header" id="site-header"></header>
+  <main id="content" class="contact" tabindex="-1">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow"><span></span> 03 / CONTACT US</p>
+        <h1 class="page-title">We’d Love to<br><em>Hear From You.</em></h1>
+        <p class="contact-intro">Have a question about our collection or want to place an order? Tell us which variety caught your eye, and we’ll help with availability and next steps.</p>
+        <div class="contact-methods">
+          <div><span class="method-icon"><svg aria-hidden="true"><use href="#instagram"/></svg></span><div><h2>Instagram</h2><p>Ask a question or place an order by direct message.</p><a data-instagram-dm href="https://www.instagram.com/yallah_njerbo?hvrq=OGRjdTF5d2hvemZ4" target="_blank" rel="noopener noreferrer">Message Us on Instagram <svg aria-hidden="true"><use href="#external"/></svg></a></div></div>
+          <div><span class="method-icon"><svg aria-hidden="true"><use href="#email"/></svg></span><div><h2>Email</h2><p>Contact us for product and wholesale inquiries.</p><a data-email>Send Us an Email <svg aria-hidden="true"><use href="#arrow"/></svg></a><p data-email-preview hidden>Email is a placeholder until a brand address is confirmed.</p></div></div>
+        </div>
+      </div>
+      <form id="message-form" class="form">
+        <h2>Send a Note</h2>
+        <div class="field-row">
+          <label>Full Name<input name="name" autocomplete="name" placeholder="Your name" required maxlength="100"></label>
+          <label>Email Address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></label>
+        </div>
+        <label>Reason for Contact<select name="reason" required>
+          <option value="" disabled selected>Select a reason</option>
+          <option>Product Inquiry</option><option>Order Request</option><option>Wholesale</option><option>General Question</option>
+        </select></label>
+        <label>Message<textarea name="message" placeholder="How can we help?" required rows="4" maxlength="1500"></textarea></label>
+        <button class="button primary" type="submit">Prepare Email Draft <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <p class="form-note">Opens your email app. Nothing is sent from this site.</p>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </main>
+  <footer class="footer" id="site-footer"></footer>
+</body>
+</html>
